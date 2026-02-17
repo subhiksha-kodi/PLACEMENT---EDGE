@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==3.2.0
+python-multipart
+pdfplumber
+pytesseract
+Pillow
+python-docx
+spacy
+python-magic
+python-magic-bin; sys_platform == 'win32'
